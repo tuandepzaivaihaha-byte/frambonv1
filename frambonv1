@@ -1,0 +1,602 @@
+-- ts file was generated at discord.gg/25ms
+
+game:GetService('StarterGui'):SetCore('SendNotification', {
+    Title = 'Calculating...',
+    Text = ' Calculating bonds please wait',
+    Duration = 5,
+});
+(function()
+    local _Frame = Instance.new('Frame')
+
+    _Frame.Name = 'ExecutorCreditNotification'
+    _Frame.AnchorPoint = Vector2.new(1, 0)
+    _Frame.Position = UDim2.new(1, -20, 0, 20)
+    _Frame.Size = UDim2.new(0, 300, 0, 120)
+    _Frame.BackgroundColor3 = Color3.fromRGB(30, 30, 36)
+    _Frame.BackgroundTransparency = 0.2
+    _Frame.BorderSizePixel = 0
+    _Frame.ZIndex = 100
+
+    local _UICorner = Instance.new('UICorner')
+
+    _UICorner.CornerRadius = UDim.new(0, 8)
+    _UICorner.Parent = _Frame
+
+    local _UIStroke = Instance.new('UIStroke')
+
+    _UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    _UIStroke.Color = Color3.fromRGB(60, 60, 70)
+    _UIStroke.Thickness = 1
+    _UIStroke.Transparency = 0.7
+    _UIStroke.Parent = _Frame
+
+    local _UIGradient = Instance.new('UIGradient')
+
+    _UIGradient.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(40, 40, 48)),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(30, 30, 36)),
+    })
+    _UIGradient.Rotation = 90
+    _UIGradient.Parent = _Frame
+
+    local _TextLabel = Instance.new('TextLabel')
+
+    _TextLabel.Name = 'Title'
+    _TextLabel.Text = 'Script Loaded'
+    _TextLabel.Font = Enum.Font.GothamBold
+    _TextLabel.TextSize = 18
+    _TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+    _TextLabel.BackgroundTransparency = 1
+    _TextLabel.Position = UDim2.new(0, 15, 0, 15)
+    _TextLabel.Size = UDim2.new(1, -30, 0, 20)
+    _TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+    _TextLabel.ZIndex = 101
+    _TextLabel.Parent = _Frame
+
+    local _TextButton = Instance.new('TextButton')
+
+    _TextButton.Name = 'DiscordButton'
+    _TextButton.Text = 'Copy Discord Link?'
+    _TextButton.Font = Enum.Font.GothamBold
+    _TextButton.TextSize = 14
+    _TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    _TextButton.BackgroundColor3 = Color3.fromRGB(88, 101, 242)
+    _TextButton.BackgroundTransparency = 0.2
+    _TextButton.Position = UDim2.new(0, 15, 0, 40)
+    _TextButton.Size = UDim2.new(1, -30, 0, 30)
+    _TextButton.ZIndex = 101
+
+    local _UICorner2 = Instance.new('UICorner')
+
+    _UICorner2.CornerRadius = UDim.new(0, 6)
+    _UICorner2.Parent = _TextButton
+
+    local _UIStroke2 = Instance.new('UIStroke')
+
+    _UIStroke2.Color = Color3.fromRGB(255, 255, 255)
+    _UIStroke2.Thickness = 1
+    _UIStroke2.Transparency = 0.8
+    _UIStroke2.Parent = _TextButton
+
+    _TextButton.MouseEnter:Connect(function()
+        _TextButton.BackgroundTransparency = 0
+    end)
+    _TextButton.MouseLeave:Connect(function()
+        _TextButton.BackgroundTransparency = 0.2
+    end)
+    _TextButton.MouseButton1Click:Connect(function()
+        setclipboard('https://discord.gg/9HTnb63CCd')
+
+        _TextButton.Text = 'Copied to clipboard!'
+
+        task.wait(2)
+
+        _TextButton.Text = 'Copy Discord Link?'
+    end)
+
+    _TextButton.Parent = _Frame
+
+    local _TextLabel2 = Instance.new('TextLabel')
+
+    _TextLabel2.Name = 'Credit'
+    _TextLabel2.Text = 'Made by InvertedTh or narcoticzz_. in discord!'
+    _TextLabel2.Font = Enum.Font.Gotham
+    _TextLabel2.TextSize = 14
+    _TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+    _TextLabel2.BackgroundTransparency = 1
+    _TextLabel2.Position = UDim2.new(0, 15, 0, 80)
+    _TextLabel2.Size = UDim2.new(1, -30, 0, 20)
+    _TextLabel2.TextXAlignment = Enum.TextXAlignment.Left
+    _TextLabel2.ZIndex = 101
+    _TextLabel2.Parent = _Frame
+
+    local _ImageLabel = Instance.new('ImageLabel')
+
+    _ImageLabel.Name = 'Icon'
+    _ImageLabel.Image = 'rbxassetid://79638160124355'
+    _ImageLabel.BackgroundTransparency = 1
+    _ImageLabel.Position = UDim2.new(1, -40, 0, 15)
+    _ImageLabel.Size = UDim2.new(0, 24, 0, 24)
+    _ImageLabel.ZIndex = 101
+    _ImageLabel.Parent = _Frame
+
+    local _ScreenGui = Instance.new('ScreenGui')
+
+    _ScreenGui.Name = 'ExecutorCreditGui'
+    _ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+    _ScreenGui.Parent = game:GetService('CoreGui') or game.Players.LocalPlayer:WaitForChild('PlayerGui')
+    _Frame.Parent = _ScreenGui
+    _Frame.Position = UDim2.new(1, 320, 0, 20)
+
+    _Frame:TweenPosition(UDim2.new(1, -20, 0, 20), Enum.EasingDirection.Out, Enum.EasingStyle.Quad, 0.5, true)
+    task.delay(8, function()
+        _Frame:TweenPosition(UDim2.new(1, 320, 0, 20), Enum.EasingDirection.In, Enum.EasingStyle.Quad, 0.5, true, function()
+            _ScreenGui:Destroy()
+        end)
+    end)
+end)()
+
+local _Players = game:GetService('Players')
+local _ReplicatedStorage = game:GetService('ReplicatedStorage')
+local _Workspace = game:GetService('Workspace')
+local _TweenService = game:GetService('TweenService')
+
+game:GetService('GuiService')
+
+local _LocalPlayer = _Players.LocalPlayer
+local u17 = _LocalPlayer.Character or _LocalPlayer.CharacterAdded:Wait()
+local v18 = u17
+local u19 = u17.WaitForChild(v18, 'HumanoidRootPart')
+local v20 = u17
+local u21 = u17.WaitForChild(v20, 'Humanoid');
+
+(function()
+    local function u23()
+        local v22 = _LocalPlayer.Backpack:FindFirstChild('Shovel') or u17:FindFirstChild('Shovel')
+
+        if v22 and not u17:FindFirstChild('Shovel') then
+            v22.Parent = u17
+        end
+    end
+
+    _LocalPlayer.CharacterAdded:Connect(function(p24)
+        u17 = p24
+        u19 = u17:WaitForChild('HumanoidRootPart')
+        u21 = u17:WaitForChild('Humanoid')
+
+        u23()
+        p24.ChildRemoved:Connect(function(p25)
+            if p25.Name == 'Shovel' then
+                u23()
+            end
+        end)
+    end)
+    u23()
+    u17.ChildRemoved:Connect(function(p26)
+        if p26.Name == 'Shovel' then
+            u23()
+        end
+    end)
+
+    local _Shovel = u17:WaitForChild('Shovel')
+    local _SwingMelee = _ReplicatedStorage:WaitForChild('Shared'):WaitForChild('Network'):WaitForChild('RemoteEvent'):WaitForChild('SwingMelee')
+    local u29 = {
+        _Shovel,
+        1749362674.709152,
+        Vector3.new(0.8865364193916321, -0.45698079466819763, 0.07226148992776871),
+    }
+
+    spawn(function()
+        while true do
+            _SwingMelee:FireServer(unpack(u29))
+            task.wait()
+        end
+    end)
+end)()
+
+local _ScreenGui2 = Instance.new('ScreenGui')
+
+_ScreenGui2.Name = 'BondCounter'
+_ScreenGui2.Parent = _LocalPlayer:WaitForChild('PlayerGui')
+_ScreenGui2.ResetOnSpawn = false
+
+local _Frame2 = Instance.new('Frame')
+
+_Frame2.Size = UDim2.new(0, 250, 0, 120)
+_Frame2.Position = UDim2.new(0.5, -125, 0.1, 0)
+_Frame2.AnchorPoint = Vector2.new(0.5, 0)
+_Frame2.BackgroundColor3 = Color3.fromRGB(20, 20, 30)
+_Frame2.BackgroundTransparency = 0.7
+_Frame2.BorderSizePixel = 0
+_Frame2.Parent = _ScreenGui2
+
+local _UICorner3 = Instance.new('UICorner')
+
+_UICorner3.CornerRadius = UDim.new(0, 8)
+_UICorner3.Parent = _Frame2
+
+local _TextLabel3 = Instance.new('TextLabel')
+
+_TextLabel3.Text = 'CALCULATING BONDS...'
+_TextLabel3.Size = UDim2.new(1, -20, 0, 30)
+_TextLabel3.Position = UDim2.new(0, 10, 0, 10)
+_TextLabel3.BackgroundTransparency = 1
+_TextLabel3.TextColor3 = Color3.fromRGB(255, 215, 0)
+_TextLabel3.Font = Enum.Font.GothamBlack
+_TextLabel3.TextSize = 20
+_TextLabel3.TextXAlignment = Enum.TextXAlignment.Left
+_TextLabel3.Parent = _Frame2
+
+local _Frame3 = Instance.new('Frame')
+
+_Frame3.Size = UDim2.new(1, -20, 0, 6)
+_Frame3.Position = UDim2.new(0, 10, 0, 45)
+_Frame3.BackgroundColor3 = Color3.fromRGB(40, 40, 50)
+_Frame3.BorderSizePixel = 0
+_Frame3.Parent = _Frame2
+
+local _UICorner4 = Instance.new('UICorner')
+
+_UICorner4.CornerRadius = UDim.new(1, 0)
+_UICorner4.Parent = _Frame3
+
+local _Frame4 = Instance.new('Frame')
+
+_Frame4.Size = UDim2.new(0, 0, 1, 0)
+_Frame4.BackgroundColor3 = Color3.fromRGB(0, 200, 100)
+_Frame4.BorderSizePixel = 0
+_Frame4.Parent = _Frame3
+
+local _UICorner5 = Instance.new('UICorner')
+
+_UICorner5.CornerRadius = UDim.new(1, 0)
+_UICorner5.Parent = _Frame4
+
+local _TextLabel4 = Instance.new('TextLabel')
+
+_TextLabel4.Text = '0/0'
+_TextLabel4.Size = UDim2.new(1, -20, 0, 30)
+_TextLabel4.Position = UDim2.new(0, 10, 0, 55)
+_TextLabel4.BackgroundTransparency = 1
+_TextLabel4.TextColor3 = Color3.fromRGB(255, 255, 255)
+_TextLabel4.Font = Enum.Font.GothamBold
+_TextLabel4.TextSize = 22
+_TextLabel4.TextXAlignment = Enum.TextXAlignment.Left
+_TextLabel4.Parent = _Frame2
+
+local _TextLabel5 = Instance.new('TextLabel')
+
+_TextLabel5.Text = '00:00'
+_TextLabel5.Size = UDim2.new(1, -20, 0, 20)
+_TextLabel5.Position = UDim2.new(0, 10, 0, 85)
+_TextLabel5.BackgroundTransparency = 1
+_TextLabel5.TextColor3 = Color3.fromRGB(180, 180, 180)
+_TextLabel5.Font = Enum.Font.GothamMedium
+_TextLabel5.TextSize = 16
+_TextLabel5.TextXAlignment = Enum.TextXAlignment.Left
+_TextLabel5.Parent = _Frame2
+
+local u40 = nil
+local u41 = nil
+local u42 = nil
+
+_Frame2.InputBegan:Connect(function(p43)
+    if p43.UserInputType == Enum.UserInputType.MouseButton1 or p43.UserInputType == Enum.UserInputType.Touch then
+        u41 = p43.Position
+        u42 = _Frame2.Position
+
+        p43.Changed:Connect(function()
+            if p43.UserInputState == Enum.UserInputState.End then
+                u41 = nil
+            end
+        end)
+    end
+end)
+_Frame2.InputChanged:Connect(function(p44)
+    if p44.UserInputType == Enum.UserInputType.MouseMovement or p44.UserInputType == Enum.UserInputType.Touch then
+        u40 = p44
+    end
+end)
+game:GetService('UserInputService').InputChanged:Connect(function(p45)
+    if p45 == u40 and u41 then
+        local v46 = p45.Position - u41
+
+        _Frame2.Position = UDim2.new(u42.X.Scale, u42.X.Offset + v46.X, u42.Y.Scale, u42.Y.Offset + v46.Y)
+    end
+end)
+
+local function u52(p47, p48)
+    _TextLabel4.Text = string.format('%d/%d', p47, p48)
+    _Frame4.Size = UDim2.new(p47 / p48, 0, 1, 0)
+
+    local v49 = p47 / p48
+    local v50, v51
+
+    if v49 < 0.5 then
+        v50 = math.floor(255 * v49 * 2)
+        v51 = 255
+    else
+        v51 = math.floor(255 * (1 - v49) * 2)
+        v50 = 255
+    end
+
+    _Frame4.BackgroundColor3 = Color3.fromRGB(v51, v50, 0)
+end
+local function u56(p53)
+    local v54 = math.floor(p53 / 60)
+    local v55 = p53 % 60
+
+    _TextLabel5.Text = string.format('%02d:%02d', v54, v55)
+end
+
+local _Network = _ReplicatedStorage:WaitForChild('Shared'):WaitForChild('Network')
+local _ActivateObject = require(_Network:WaitForChild('RemotePromise')).new('ActivateObject')
+local _EndDecision = _ReplicatedStorage:WaitForChild('Remotes'):WaitForChild('EndDecision')
+local v60 = not (syn and syn.queue_on_teleport) and (not queue_on_teleport and fluxus)
+
+if v60 then
+    v60 = fluxus.queue_on_teleport
+end
+
+local u61 = {}
+local u62 = {}
+local u63 = 0
+local u64 = os.time()
+local v65 = coroutine.create(function()
+    while true do
+        u56(os.time() - u64)
+        task.wait(1)
+    end
+end)
+
+coroutine.resume(v65)
+
+local function v73()
+    local _RuntimeItems = _Workspace:WaitForChild('RuntimeItems')
+    local v67, v68, v69 = ipairs(_RuntimeItems:GetChildren())
+
+    while true do
+        local v70
+
+        v69, v70 = v67(v68, v69)
+
+        if v69 == nil then
+            break
+        end
+        if v70.Name:match('Bond') then
+            local v71 = v70.PrimaryPart or v70:FindFirstChildWhichIsA('BasePart')
+
+            if v71 then
+                local v72 = ('%.1f_%.1f_%.1f'):format(v71.Position.X, v71.Position.Y, v71.Position.Z)
+
+                if not u62[v72] then
+                    u62[v72] = true
+
+                    table.insert(u61, {
+                        item = v70,
+                        pos = v71.Position,
+                        key = v72,
+                        collected = false,
+                    })
+                    u52(u63, #u61)
+                end
+            end
+        end
+    end
+end
+
+local v74 = CFrame.new(-424.448975, 26.055481, -49040.6562, -1, 0, 0, 0, 1, 0, 0, 0, -1)
+local v75 = 50
+local u76 = u40
+local u77 = u42
+local v78 = u63
+local v79 = u61
+local u80 = u41
+local u81 = u21
+local v82 = u64
+local v83 = _TextLabel4
+local v84 = u19
+
+for v85 = 1, v75 do
+    v84.CFrame = v84.CFrame:Lerp(v74, v85 / v75)
+
+    task.wait(0.3)
+    v73()
+    task.wait(0.1)
+end
+
+v84.CFrame = v74
+
+task.wait(0.3)
+v73()
+
+_TextLabel3.Text = 'BONDS COLLECTING'
+
+local _Chair = _Workspace:WaitForChild('RuntimeItems'):FindFirstChild('Chair')
+local v87 = assert
+local v88
+
+if _Chair then
+    v88 = _Chair:FindFirstChild('Seat')
+else
+    v88 = _Chair
+end
+
+v87(v88, 'Chair not found')
+
+local _Seat = _Chair.Seat
+
+local function v91()
+    if u81.SeatPart ~= _Seat then
+        _Seat:Sit(u81)
+
+        local v90 = 0
+
+        while u81.SeatPart ~= _Seat and v90 < 2 do
+            task.wait(0.1)
+
+            v90 = v90 + 0.1
+        end
+
+        if u81.SeatPart ~= _Seat then
+            return false
+        end
+    end
+
+    return true
+end
+
+if not v91() then
+    return
+end
+
+local v92, v93, v94 = ipairs(v79)
+local v95 = _Seat
+local v96 = nil
+
+while true do
+    local v97
+
+    v94, v97 = v92(v93, v94)
+
+    if v94 == nil then
+        break
+    end
+    if not v97.collected then
+        local v98 = CFrame.new(v97.pos) * CFrame.new(0, 2, 0)
+
+        v95:PivotTo(v98)
+        task.wait(0.1)
+
+        if not v91() then
+            break
+        end
+
+        local v99 = 0
+
+        while v99 < 3 and not v97.collected do
+            _ActivateObject:InvokeServer(v97.item)
+            task.wait(0.3)
+
+            if v97.item.Parent then
+                v99 = v99 + 1
+            else
+                v97.collected = true
+                u63 = v78 + 1
+
+                u52(u63, #v79)
+
+                v83.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+                task.wait(0.1)
+
+                v83.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+                task.wait(0.1)
+
+                v83.TextColor3 = Color3.fromRGB(0, 255, 0)
+                v96 = v98
+                v78 = u63
+            end
+        end
+    end
+end
+
+if v96 then
+    v95:PivotTo(v96)
+end
+
+local _ScreenGui3 = Instance.new('ScreenGui')
+
+_ScreenGui3.Name = 'CompletionScreen'
+_ScreenGui3.Parent = _LocalPlayer:WaitForChild('PlayerGui')
+_ScreenGui3.ResetOnSpawn = false
+
+local _Frame5 = Instance.new('Frame')
+
+_Frame5.Size = UDim2.new(0, 300, 0, 200)
+_Frame5.Position = UDim2.new(0.5, -150, 0.5, -100)
+_Frame5.AnchorPoint = Vector2.new(0.5, 0.5)
+_Frame5.BackgroundColor3 = Color3.fromRGB(30, 30, 40)
+_Frame5.BackgroundTransparency = 0.2
+_Frame5.BorderSizePixel = 0
+_Frame5.Parent = _ScreenGui3
+
+local _UICorner6 = Instance.new('UICorner')
+
+_UICorner6.CornerRadius = UDim.new(0, 12)
+_UICorner6.Parent = _Frame5
+
+local _TextLabel6 = Instance.new('TextLabel')
+
+_TextLabel6.Text = 'COLLECTION COMPLETE!'
+_TextLabel6.Size = UDim2.new(1, -20, 0, 40)
+_TextLabel6.Position = UDim2.new(0, 10, 0, 10)
+_TextLabel6.BackgroundTransparency = 1
+_TextLabel6.TextColor3 = Color3.fromRGB(255, 215, 0)
+_TextLabel6.Font = Enum.Font.GothamBlack
+_TextLabel6.TextSize = 24
+_TextLabel6.Parent = _Frame5
+
+local _TextLabel7 = Instance.new('TextLabel')
+
+_TextLabel7.Text = string.format('Bonds Collected: %d/%d\nTime Taken: %02d:%02d', v78, #v79, math.floor((os.time() - v82) / 60), (os.time() - v82) % 60)
+_TextLabel7.Size = UDim2.new(1, -20, 0, 100)
+_TextLabel7.Position = UDim2.new(0, 10, 0, 60)
+_TextLabel7.BackgroundTransparency = 1
+_TextLabel7.TextColor3 = Color3.fromRGB(255, 255, 255)
+_TextLabel7.Font = Enum.Font.GothamMedium
+_TextLabel7.TextSize = 18
+_TextLabel7.TextYAlignment = Enum.TextYAlignment.Top
+_TextLabel7.Parent = _Frame5
+
+_Frame5.InputBegan:Connect(function(p105)
+    if p105.UserInputType == Enum.UserInputType.MouseButton1 or p105.UserInputType == Enum.UserInputType.Touch then
+        u80 = p105.Position
+        u77 = _Frame5.Position
+
+        p105.Changed:Connect(function()
+            if p105.UserInputState == Enum.UserInputState.End then
+                u80 = nil
+            end
+        end)
+    end
+end)
+_Frame5.InputChanged:Connect(function(p106)
+    if p106.UserInputType == Enum.UserInputType.MouseMovement or p106.UserInputType == Enum.UserInputType.Touch then
+        u76 = p106
+    end
+end)
+
+_Frame5.BackgroundTransparency = 1
+_TextLabel6.TextTransparency = 1
+_TextLabel7.TextTransparency = 1
+
+local v107 = _TweenService:Create(_Frame5, TweenInfo.new(0.5), {BackgroundTransparency = 0.2})
+local v108 = _TweenService:Create(_TextLabel6, TweenInfo.new(0.5), {TextTransparency = 0})
+local v109 = _TweenService:Create(_TextLabel7, TweenInfo.new(0.5), {TextTransparency = 0})
+
+v107:Play()
+task.wait(0.2)
+v108:Play()
+task.wait(0.3)
+v109:Play()
+
+for _ = 1, 3 do
+    v83.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+    task.wait(0.1)
+
+    v83.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+    task.wait(0.1)
+end
+
+v83.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+u81:TakeDamage(999999)
+_EndDecision:FireServer(false)
+
+if v60 then
+    v60('loadstring(game:HttpGet("YOUR_SCRIPT_URL"))()')
+end
